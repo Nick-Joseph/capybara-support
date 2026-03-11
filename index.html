@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capybara - Clinical Trial Finder</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #1d1d1f;
+            background: #fff;
+            line-height: 1.6;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 24px 48px;
+            background: linear-gradient(180deg, #f5f0eb 0%, #fff 100%);
+        }
+        .hero h1 { font-size: 2.4rem; font-weight: 700; margin-bottom: 8px; }
+        .hero .subtitle { font-size: 1.1rem; color: #6e6e73; margin-bottom: 32px; }
+        .hero .tagline { font-size: 1rem; color: #1d1d1f; max-width: 500px; margin: 0 auto 32px; }
+
+        /* Nav links */
+        .page-nav {
+            display: flex; justify-content: center; gap: 24px;
+            padding: 16px 0; border-bottom: 1px solid #e5e5e7;
+            position: sticky; top: 0; background: #fff; z-index: 10;
+        }
+        .page-nav a {
+            color: #0071e3; text-decoration: none; font-size: 0.95rem; font-weight: 500;
+        }
+        .page-nav a:hover { text-decoration: underline; }
+
+        /* Sections */
+        section { padding: 48px 0; }
+        section + section { border-top: 1px solid #e5e5e7; }
+        h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 24px; }
+        h3 { font-size: 1.1rem; font-weight: 600; margin: 24px 0 8px; color: #1d1d1f; }
+        p { margin-bottom: 12px; color: #424245; font-size: 0.95rem; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin-bottom: 6px; color: #424245; font-size: 0.95rem; }
+
+        /* Support card */
+        .support-card {
+            background: #f5f5f7; border-radius: 16px; padding: 32px; text-align: center;
+        }
+        .support-card h3 { margin-top: 0; }
+        .support-card a {
+            display: inline-block; margin-top: 16px; padding: 12px 32px;
+            background: #0071e3; color: #fff; text-decoration: none;
+            border-radius: 8px; font-weight: 600; font-size: 0.95rem;
+        }
+        .support-card a:hover { background: #0077ed; }
+
+        /* Footer */
+        footer {
+            text-align: center; padding: 32px 24px; color: #86868b;
+            font-size: 0.85rem; border-top: 1px solid #e5e5e7;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Capybara</h1>
+    <p class="subtitle">Clinical Trial Finder</p>
+    <p class="tagline">Discover clinical trials that match your health profile. Search thousands of recruiting studies from ClinicalTrials.gov, get daily briefings, and contact study teams directly.</p>
+</div>
+
+<!-- Navigation -->
+<nav class="page-nav">
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Service</a>
+</nav>
+
+<div class="container">
+
+<!-- Support -->
+<section id="support">
+    <h2>Support</h2>
+
+    <h3>How are trials recommended?</h3>
+    <p>Capybara uses the health conditions you add to your profile to search ClinicalTrials.gov for actively recruiting studies. Trials are ranked by relevance and filtered to your location when provided.</p>
+
+    <h3>Is my health data shared?</h3>
+    <p>Your profile data (conditions, age, sex, location) is stored locally on your device. If you import from the Health app, that data stays on-device too. Nothing is sent to external servers except your search queries to ClinicalTrials.gov.</p>
+
+    <h3>What do the trial statuses mean?</h3>
+    <ul>
+        <li><strong>Recruiting</strong> &mdash; The trial is actively looking for participants. You may be able to enroll.</li>
+        <li><strong>Not Yet Recruiting</strong> &mdash; The trial has been registered but is not yet accepting participants.</li>
+        <li><strong>Active, Not Recruiting</strong> &mdash; The trial is ongoing but no longer enrolling new participants.</li>
+        <li><strong>Completed</strong> &mdash; The trial has finished.</li>
+    </ul>
+
+    <h3>How do I contact a study team?</h3>
+    <p>On any trial detail page, scroll down to the Contact Information or Locations section. You'll find names, phone numbers, and email addresses for the study coordinators. Tap a phone number to call or an email to send a message directly.</p>
+
+    <h3>Why can't I find trials near me?</h3>
+    <p>Make sure you've added your city and state in the Profile tab, or tap "Use My Location" for accuracy. Not all trials have nearby sites. Try broadening your search or removing the location filter.</p>
+
+    <div class="support-card">
+        <h3>Need more help?</h3>
+        <p>Contact us and we'll get back to you as soon as possible.</p>
+        <a href="mailto:support@capybarahealth.app?subject=Capybara%20Support%20Request">Email Support</a>
+    </div>
+</section>
+
+<!-- Privacy Policy -->
+<section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p><em>Last updated: March 2026</em></p>
+
+    <h3>1. Introduction</h3>
+    <p>Capybara ("the App") is a clinical trial discovery tool. Your privacy is important to us. This Privacy Policy explains what data the App collects, how it is used, and how it is protected.</p>
+
+    <h3>2. Data We Collect</h3>
+    <p>The App may collect the following data, all of which is stored locally on your device:</p>
+    <ul>
+        <li>Profile information: name, date of birth, sex, and health conditions you enter manually or import from HealthKit</li>
+        <li>Location: city, state, and coordinates (only when you grant permission or enter them manually)</li>
+        <li>Bookmarked clinical trials and reading history</li>
+        <li>App preferences such as appearance mode and notification settings</li>
+    </ul>
+
+    <h3>3. Health Data</h3>
+    <p>If you choose to use the HealthKit integration, the App requests read-only access to:</p>
+    <ul>
+        <li>Health conditions (clinical records)</li>
+        <li>Date of birth</li>
+        <li>Biological sex</li>
+    </ul>
+    <p>This data is used solely to pre-fill your profile and improve trial recommendations. Health data is never transmitted to external servers, sold, or shared with third parties.</p>
+
+    <h3>4. Location Data</h3>
+    <p>The App may request access to your device location to find clinical trials near you. Location data is:</p>
+    <ul>
+        <li>Used only to search for nearby trials and calculate distances to trial sites</li>
+        <li>Stored locally on your device</li>
+        <li>Never shared with third parties</li>
+    </ul>
+    <p>You can use the App without granting location access by manually entering your city and state.</p>
+
+    <h3>5. Authentication</h3>
+    <p>If you create an account, authentication is handled by Supabase, a third-party backend service. Your email address and authentication tokens are managed by Supabase according to their privacy policy. The App does not store your password locally.</p>
+
+    <h3>6. Data Storage</h3>
+    <p>Your personal data is stored locally on your device using Apple's SwiftData framework, which benefits from iOS data protection encryption. Specifically:</p>
+    <ul>
+        <li>Profile data, health conditions, and bookmarked trials are stored on-device only</li>
+        <li>No personal data is uploaded to our servers or shared with third parties</li>
+        <li>Appearance preferences are stored in UserDefaults on your device</li>
+    </ul>
+
+    <h3>7. Third-Party Services</h3>
+    <p>The App interacts with the following third-party services:</p>
+    <ul>
+        <li><strong>ClinicalTrials.gov API</strong> &mdash; to retrieve publicly available clinical trial data. No personal data is sent to this service.</li>
+        <li><strong>Supabase</strong> &mdash; for optional user authentication. Only your email and auth credentials are handled by Supabase if you choose to create an account.</li>
+        <li><strong>Apple HealthKit</strong> &mdash; for optional health data import, with your explicit permission. Data stays on your device.</li>
+    </ul>
+
+    <h3>8. Data Sharing</h3>
+    <p>Capybara does not sell, rent, or share your personal data with any third parties for marketing, advertising, or analytics purposes. The App contains no third-party analytics SDKs, ad networks, or tracking frameworks.</p>
+
+    <h3>9. Data Retention and Deletion</h3>
+    <p>Your data remains on your device until you choose to delete it. You can delete all your data at any time by:</p>
+    <ul>
+        <li>Using the "Delete Account &amp; Data" option in your Profile settings</li>
+        <li>Uninstalling the App from your device</li>
+    </ul>
+
+    <h3>10. Children's Privacy</h3>
+    <p>The App is not directed at children under the age of 13. We do not knowingly collect personal information from children. Clinical trial eligibility is determined by individual study criteria, not by the App.</p>
+
+    <h3>11. Security</h3>
+    <p>The App uses HTTPS for all network communication. Local data is protected by iOS data protection. Authentication tokens are stored securely by the Supabase SDK using the iOS Keychain.</p>
+
+    <h3>12. Changes to This Policy</h3>
+    <p>We may update this Privacy Policy from time to time. The "Last updated" date at the top reflects the most recent revision. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+    <h3>13. Contact</h3>
+    <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:support@capybarahealth.app">support@capybarahealth.app</a>.</p>
+</section>
+
+<!-- Terms of Service -->
+<section id="terms">
+    <h2>Terms of Service</h2>
+    <p><em>Last updated: March 2026</em></p>
+
+    <h3>1. Acceptance of Terms</h3>
+    <p>By downloading, installing, or using the Capybara mobile application ("App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+
+    <h3>2. Description of Service</h3>
+    <p>Capybara is a clinical trial discovery tool that helps users find and track clinical trials listed on ClinicalTrials.gov, a service of the U.S. National Library of Medicine. The App provides:</p>
+    <ul>
+        <li>Search and filtering of publicly available clinical trial data</li>
+        <li>Personalized trial recommendations based on user-provided health conditions</li>
+        <li>Bookmarking and tracking of trials of interest</li>
+        <li>Daily briefing digests summarizing trial activity</li>
+        <li>Optional HealthKit integration to import health conditions</li>
+    </ul>
+
+    <h3>3. Not Medical Advice</h3>
+    <p>Capybara does not provide medical advice, diagnosis, or treatment. The information presented in the App is sourced from publicly available clinical trial registrations and is intended for informational purposes only. Always consult a qualified healthcare provider before making decisions about participating in a clinical trial or changing your medical care.</p>
+
+    <h3>4. Data Sources and Accuracy</h3>
+    <p>Clinical trial data displayed in the App is retrieved from the ClinicalTrials.gov API. While we strive to present this data accurately, we do not guarantee the completeness, accuracy, or timeliness of the information. Trial statuses, eligibility criteria, and contact information may change without notice. Always verify details directly with the study team or on ClinicalTrials.gov.</p>
+
+    <h3>5. User Accounts and Data</h3>
+    <p>You may use certain features of the App without creating an account. If you choose to create an account:</p>
+    <ul>
+        <li>You are responsible for maintaining the security of your login credentials.</li>
+        <li>You agree to provide accurate information when creating your profile.</li>
+        <li>Your profile data, health conditions, and bookmarked trials are stored locally on your device.</li>
+        <li>Signing out preserves your local data. You may delete all your data at any time through the "Delete Account &amp; Data" option in your profile settings.</li>
+    </ul>
+
+    <h3>6. Health Data</h3>
+    <p>If you choose to use the HealthKit integration, Capybara will request read-only access to your health conditions, date of birth, and biological sex. This data is:</p>
+    <ul>
+        <li>Used solely to pre-fill your profile and improve trial recommendations</li>
+        <li>Stored only on your device</li>
+        <li>Never sold, shared with third parties, or transmitted to external servers for profiling purposes</li>
+    </ul>
+
+    <h3>7. Location Data</h3>
+    <p>Capybara may request access to your location to help find clinical trials near you. Location data is used only for this purpose and to calculate distances to trial sites. You can use the App without granting location access by manually entering your city and state.</p>
+
+    <h3>8. Prohibited Uses</h3>
+    <p>You agree not to:</p>
+    <ul>
+        <li>Use the App for any unlawful purpose</li>
+        <li>Attempt to reverse engineer, decompile, or disassemble the App</li>
+        <li>Use automated systems or bots to access the App or its data</li>
+        <li>Misrepresent your identity or health information to clinical trial study teams</li>
+        <li>Use information obtained through the App to harass or contact study participants</li>
+    </ul>
+
+    <h3>9. Intellectual Property</h3>
+    <p>The Capybara App, including its design, code, and branding, is the property of its developers. Clinical trial data is provided by ClinicalTrials.gov and is in the public domain. The ClinicalTrials.gov name and logo are the property of the U.S. National Library of Medicine.</p>
+
+    <h3>10. Disclaimer of Warranties</h3>
+    <p>The App is provided "as is" and "as available" without warranties of any kind, either express or implied. We do not warrant that the App will be uninterrupted, error-free, or free of harmful components. We make no guarantees regarding the accuracy of clinical trial data or the suitability of any trial for your specific medical situation.</p>
+
+    <h3>11. Limitation of Liability</h3>
+    <p>To the maximum extent permitted by law, the developers of Capybara shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App, including but not limited to decisions made based on clinical trial information presented in the App.</p>
+
+    <h3>12. Changes to These Terms</h3>
+    <p>We may update these Terms from time to time. The "Last updated" date at the top of this page reflects the most recent revision. Continued use of the App after changes constitutes acceptance of the updated Terms.</p>
+
+    <h3>13. Contact</h3>
+    <p>If you have questions about these Terms, please contact us at <a href="mailto:support@capybarahealth.app">support@capybarahealth.app</a>.</p>
+</section>
+
+</div>
+
+<footer>
+    &copy; 2026 Nick Joseph. All rights reserved.<br>
+    Data provided by ClinicalTrials.gov, a service of the U.S. National Library of Medicine.
+</footer>
+
+</body>
+</html>
